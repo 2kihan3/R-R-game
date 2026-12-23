@@ -1,0 +1,12 @@
+{
+  "description": "摇滚肉鸽塔防（抖音小游戏端）",
+  "appid": "touristappid",
+  "projectname": "rock-rogue-td",
+  "compileType": "game",
+  "setting": {
+    "es6": true,
+    "minified": false,
+    "urlCheck": false
+  },
+  "condition": {}
+}

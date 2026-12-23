@@ -1,0 +1,22 @@
+{
+  "name": "rock-rogue-td",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "摇滚肉鸽塔防（TypeScript + Canvas 2D + esbuild）",
+  "scripts": {
+    "dev": "node scripts/dev.mjs",
+    "typecheck": "tsc -p tsconfig.json --noEmit && tsc -p tsconfig.game.json --noEmit",
+    "test": "node --test \"src/**/*.test.ts\"",
+    "simulate": "node scripts/simulate.ts",
+    "build": "node scripts/build.mjs",
+    "build:web": "node scripts/build.mjs web",
+    "build:wechat": "node scripts/build.mjs wechat",
+    "build:douyin": "node scripts/build.mjs douyin"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "esbuild": "^0.28.2",
+    "typescript": "^7.1.2"
+  }
+}
